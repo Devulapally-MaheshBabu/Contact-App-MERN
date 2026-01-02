@@ -25,3 +25,5 @@ This is a full-stack Contact Management application built as a take-home assignm
 4.  **Run the App:**
     * Backend: `npm start` (in backend folder)
     * Frontend: `npm start` (in frontend folder)
+5.  **LIVE DEMO LINK:**
+     contact-app-mern-lemon.vercel.app
