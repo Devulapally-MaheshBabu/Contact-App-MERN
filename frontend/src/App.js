@@ -13,8 +13,7 @@ const App = () => {
   });
 
   useEffect(() => {
-    axios
-      .get("http://localhost:5000/api/contacts")
+    axios.get('https://contact-app-6jv7.onrender.com/api/contacts')
       .then((res) => setContacts(res.data));
   }, []);
 
@@ -24,7 +23,7 @@ const App = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     const res = await axios.post(
-      "http://localhost:5000/api/contacts",
+      "https://contact-app-6jv7.onrender.com/api/contacts",
       formData
     );
     setContacts([res.data, ...contacts]);
