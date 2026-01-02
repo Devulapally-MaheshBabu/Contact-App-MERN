@@ -10,7 +10,7 @@ This is a full-stack Contact Management application built as a take-home assignm
 ## 🛠️ How to Run Locally
 
 1.  **Clone the repo:**
-    `git clone <your-repo-url>`
+    `git clone <https://github.com/Devulapally-MaheshBabu/Contact-App-MERN>`
 
 2.  **Install Dependencies:**
     ```bash
