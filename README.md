@@ -2,12 +2,12 @@
 
 This is a full-stack Contact Management application built as a take-home assignment. It allows users to add, view, and delete contact information in real-time.
 
-## 🚀 Tech Stack
+## Tech Stack
 * **Frontend:** React.js, Tailwind CSS, Axios
 * **Backend:** Node.js, Express.js
 * **Database:** MongoDB Atlas
 
-## 🛠️ How to Run Locally
+## How to Run Locally
 
 1.  **Clone the repo:**
     `git clone <https://github.com/Devulapally-MaheshBabu/Contact-App-MERN>`
